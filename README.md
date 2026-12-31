@@ -1,2 +1,3 @@
-# waitco
-Water-tanker ordering application
+# Waitco
+
+An application for ordering water tankers.
